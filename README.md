@@ -16,7 +16,7 @@
     <a href="https://www.linkedin.com/in/devesh-bhagwani-374a20263/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <a href="mailto:deveshzindahai@gmail.com">
+    <a href="mailto:your-email@example.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
     <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank">
@@ -59,6 +59,46 @@
 
 <br/>
 
+### 🏆 LeetCode Profile
+
+<div align="center">
+  
+  <p>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100-new.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2024/gif/2024-07.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2024/gif/2024-08.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2024/gif/2024-09.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2024/gif/2024-10.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2024/gif/2024-11.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2024/gif/2024-12.gif" width="100" /></a>    
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/202501.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-02.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-03.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-04.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-05.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-06.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-07.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-08.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/public/images/badges/2025/gif/2025-09.gif" width="100" /></a>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/2025-50.gif" width="100" /></a>
+  </p>
+
+  <p>
+    <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/" target="_blank">
+      <img src="https://leetcard.jacoblin.cool/Devesh_Kumar_Bhagwani?theme=nord&font=Fira%20Sans%20Condensed&ext=heatmap" alt="LeetCode Stats" />
+    </a>
+  </p>
+  
+  <p> 
+    <img src="https://komarev.com/ghpvc/?username=DeveshBhagwani&label=Profile%20views&color=0e75b6&style=flat" alt="DeveshBhagwani Views" /> 
+  </p>
+
+</div>
+
+<br/>
+
 ### 📊 GitHub Stats
 
 <div align="center">
@@ -68,27 +108,6 @@
   <a href="https://github.com/DeveshBhagwani">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeveshBhagwani&layout=compact&theme=tokyonight&hide_border=true" alt="Devesh's Top Languages" />
   </a>
-</div>
-
-<br/>
-
-### 🏆 Competitive Programming
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://leetcode.com/u/Devesh_Kumar_Bhagwani/">
-          <img src="https://leetcode-stats-six.vercel.app/?username=Devesh_Kumar_Bhagwani&theme=dark&no-border=true" alt="LeetCode Stats" width="380"/>
-        </a>
-      </td>
-      <td align="center">
-        <h3><a href="https://codeforces.com/profile/deveshzindahai">Codeforces Profile</a></h3>
-        <p>User: <b>deveshzindahai</b></p>
-        <img src="https://img.shields.io/badge/Codeforces-Solve_Problem-blue?style=for-the-badge&logo=codeforces" alt="Codeforces">
-      </td>
-    </tr>
-  </table>
 </div>
 
 <br/>
